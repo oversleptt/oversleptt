@@ -1,3 +1,5 @@
+__*(pfp by seagrox on twitter)*__ 
+
 `updated this  ,, hi read pls`
 
 --- !!! DNI CRITERIA !!! ---
